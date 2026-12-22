@@ -2,7 +2,7 @@ const {getFeed}=require("./telegram");
 const http = require("http"), fs = require("fs"), path = require("path");
 const dir = path.join(__dirname, "public");
 const types = {".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".png":"image/png",".webp":"image/webp",".woff2":"font/woff2"};
-const link = process.env.TELEGRAM_LINK || "https://t.me/suerteguru";
+const link = process.env.TELEGRAM_LINK || "https://t.me/+oRyk6CX9eXc0MTk0";
 if (!/^https:\/\/t\.me\//.test(link)) throw new Error("TELEGRAM_LINK must start with https://t.me/");
 const raw = (process.env.META_PIXEL_ID || "").trim().replace(/^"(.*)"$/, "$1");
 const ids = [...new Set(raw.split(",").map(id=>id.trim()).filter(Boolean))];

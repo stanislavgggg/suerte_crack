@@ -37,6 +37,49 @@ p{margin:0}a{color:inherit}
 #answer span,.msg span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
 .msg span{-webkit-line-clamp:4}.source{display:block;color:#89e1ff;font-weight:700;line-height:1.25;text-underline-offset:3px}
 .msg .source{margin-top:8px}.phone{width:100%}.msg b{font-size:13px;margin-bottom:4px}
+</style><style>
+#topics{scroll-margin-block:80px calc(110px + var(--c,0px))}
+.cta[data-cta][aria-disabled=true]{background:linear-gradient(120deg,#413254,#302945);color:#e4dae9;border:1px solid #cbb8eb55;box-shadow:none;cursor:default;text-shadow:none}
+.cta[aria-disabled=true]::after,.cta.pending::after{display:none}
+.cta.pending{background:#562990}
+.cta.pending svg,.cta[aria-disabled=true] svg{display:none}
+.cta.pending:before{content:"↑";font-size:1.2em}
+.cta[aria-disabled=true]:before{content:"";width:20px;height:22px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23eee1ff' stroke-width='2' fill='none'%3E%3Crect x='4' y='10' width='16' height='12' rx='3'/%3E%3Cpath d='M7 10V7a5 5 0 0110 0v3M12 15v3'/%3E%3C/svg%3E")}
+.cards{perspective:800px;position:relative}
+.cards button{position:relative;isolation:isolate;touch-action:manipulation;--offset:0%;--rot:0deg;--delay:.15s}
+.cards button:first-child{--offset:104%;--rot:-22deg;--delay:.04s}
+.cards button:last-child{--offset:-104%;--rot:22deg;--delay:.26s}
+.cards button i{position:relative;overflow:hidden}
+.cards button i:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#fff9 50%,transparent 75%);transform:translateX(-130%)}
+.cards button[aria-pressed=true]:after{content:"✓";position:absolute;top:-7px;right:-5px;color:#27103f;background:#ffe487;border-radius:50%;width:23px;line-height:23px;font:bold 16px/23px system-ui;box-shadow:0 2px 6px #4c103e}
+.spark{position:absolute;z-index:4;pointer-events:none;left:var(--x);top:45%;font:22px/1 system-ui;color:#ffe180;text-shadow:0 0 10px #ff5daa}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.chosen) .cards button{animation:deal .65s var(--delay) cubic-bezier(.16,.76,.32,1.14) backwards,nudge 5.2s calc(1.7s + var(--delay)*3) ease-in-out infinite}
+ body:not(.chosen) .cards button i:after{animation:glint 5.2s calc(1.6s + var(--delay)*3) infinite}
+ #shoot{animation:bob 4.5s ease-in-out infinite}
+ .chosen .cta{animation:unlock .56s ease-out}
+ .chosen .cards button[aria-pressed=true]{animation:pick .5s ease-out}
+ .chosen .cards button[aria-pressed=true] i:after{animation:glint 3.8s .2s infinite}
+ .chosen .deck{border-color:#ffcf77a6;box-shadow:0 0 28px #ff539a38}
+}
+@keyframes deal{from{opacity:0;transform:translate(var(--offset),-55%) rotateZ(var(--rot)) rotateY(88deg) scale(.68)}to{opacity:1;transform:none}}
+@keyframes nudge{0%,18%,100%{translate:0 0}8%{translate:0 -6px}}
+@keyframes glint{0%{transform:translateX(-130%)}20%,100%{transform:translateX(130%)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-9%) rotate(5deg)}}
+@keyframes pick{0%{transform:none}40%{transform:translateY(-9px) rotateY(-27deg) scale(1.07)}78%{transform:translateY(-3px) rotateY(7deg)}100%{transform:translateY(-5px)}}
+@keyframes unlock{0%{transform:scale(.94)}55%{transform:scale(1.03);box-shadow:0 0 34px #2acaffbd}100%{transform:none}}
+</style>
+<style>
+.portrait:before{display:none}
+.photo,.photo:after{position:absolute;inset:0}
+.photo{background:url(host.webp) center 25%/cover;mask-image:linear-gradient(black 86%,transparent);pointer-events:none}
+.photo:after{content:"";background:linear-gradient(#130420ab,transparent 23%,transparent 72%,#160229bb)}
+.portrait h1{bottom:-1%;font-size:min(9vw,54px);line-height:1.04;white-space:nowrap;letter-spacing:-.03em}
+.portrait h1 em{display:inline}
+@media(min-width:900px){
+ .photo{right:-22%;background-position:51% 38%;mask-image:linear-gradient(90deg,black 69%,transparent)}
+ .portrait h1{bottom:2%;font-size:5.25vw}
+}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.7 3.3 2.900 10.600c-1.100.4-1.100 1.600 0 1.900l4.700 1.500 1.800 5.600c.3.9 1.200 1 1.800.4l2.600-2.500 4.800 3.600c.8.5 1.700.1 1.900-.9L23.400 4.700c.2-1.200-.7-1.800-1.700-1.400ZM9.600 14.800l-.4 3-1.300-4.300L18 7l-8.400 7.800Z"/></symbol>
@@ -128,20 +171,20 @@ h1{font-size:min(8.9vw,13svh,148px);bottom:7%}
 @media(max-width:899px) and (max-height:700px){.hero .portrait{max-height:calc(var(--h)*.45)}}
 </style><header class="hero">
 <div class="top"><span><img src="logo.png" width="38" height="38" alt="">Suerte Guru</span><span class="pill"><svg aria-hidden="true"><use href="#tg"/></svg>Canal de Telegram</span></div>
-<div class="portrait">
+<div class="portrait"><div class="photo" aria-hidden="true"></div>
 <button id="shoot" type="button" aria-label="Lanzar los dados"><canvas id="dice" width="320" height="320" aria-hidden="true"></canvas></button>
 <h1>Slots y bonos <em>sin rodeos</em></h1>
 </div>
 <div class="act">
-<div class="deck">
+<div class="deck" id="topics">
 <h2>¿Qué te apetece ver?</h2>
 <div class="cards" role="group" aria-label="Temas del canal">
 <button aria-pressed="false"><i></i>Slots</button>
 <button aria-pressed="false"><i></i>Bonos</button>
 <button aria-pressed="false"><i></i>Reseñas</button>
 </div>
-<p aria-live="polite" id="answer">Elige un tema para ver la última publicación.</p>
-</div><a class="cta" data-cta="hero" href="https://t.me/suerteguru"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme gratis al canal</a><p class="fine">Solo para mayores de 18 años · No hace falta jugar</p>
+<p aria-live="polite" id="answer">Elige una carta para ver la última publicación y activar el botón de Telegram.</p>
+</div><a class="cta" data-cta="hero" aria-disabled="true" role="link"><svg aria-hidden="true"><use href="#tg"/></svg>Elige una carta</a><p class="fine">Solo para mayores de 18 años · No hace falta jugar</p>
 </div>
 </header>
 <main>
@@ -157,9 +200,9 @@ h1{font-size:min(8.9vw,13svh,148px);bottom:7%}
 <section class="end" id="end">
 <img class="wheel" src="wheel.webp" loading="lazy" alt="">
 <div><h2>¿Te apuntas?</h2>
-<p>El botón te lleva a Telegram. Allí puedes unirte al canal.</p>
-<a class="cta" data-cta="steps" href="https://t.me/suerteguru"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme gratis al canal</a>
-<p class="apps">¿No tienes Telegram?<br><a href="https://apps.apple.com/app/telegram-messenger/id686449807">App Store</a> <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Google Play</a></p>
+<p id="stepsText">Elige primero el tema que más te interese.</p>
+<a class="cta pending" data-cta="steps" href="#topics"><svg aria-hidden="true"><use href="#tg"/></svg>Elige una carta</a>
+<p class="apps"><span style="flex:0 0 100%">¿No tienes Telegram?</span><a href="https://apps.apple.com/app/telegram-messenger/id686449807">App Store</a> <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Google Play</a></p>
 </div></section>
 </main>
 <style>footer{position:relative;z-index:3;background:rgb(7 2 25/.996);padding-block:30px 112px;font-size:14px;color:var(--soft)}
@@ -178,13 +221,29 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 20px}footer nav a,.lnk{display:inli
 .lnk{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 @media(max-width:350px){.top{padding-inline:12px}.top img{width:34px;height:34px}.top span{gap:7px;font-size:14px}.top .pill{padding:4px 9px;font-size:13px}.lead{font-size:16px}}
 .bar{bottom:var(--c,0px)}.consent{padding:9px 14px calc(9px + env(safe-area-inset-bottom))}.bar .cta{max-width:460px}</style>
+<style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.end>div{width:min(100%,620px);max-width:100%;padding-inline:6px}
+.end h2{font-size:min(12vw,92px);line-height:1.04;padding-inline:.06em}
+.end p,.end a,footer a,footer p,footer button,.intro h2,.band{overflow-wrap:anywhere}
+.end .cta,.bar .cta{white-space:normal;line-height:1.15;text-align:center;padding-inline:10px}
+.end .apps{display:flex;justify-content:center;flex-wrap:wrap;align-items:center}
+.end .apps br{flex-basis:100%}
+footer{padding-bottom:calc(34px + var(--c,0px) + env(safe-area-inset-bottom))}
+footer p a{max-width:100%;padding:0;margin:0}
+footer nav{gap:4px 16px}
+footer nav a,footer nav button{max-width:100%;white-space:normal;text-align:left}
+.band{transform:none;gap:min(2.4vw,36px);font-size:min(4vw,34px);padding-inline:10px}
+@media(min-width:900px){.end>div{width:53%}.end h2{font-size:min(6.6vw,92px)}.wheel{right:-12%}}
+@media(max-width:480px){.end{padding:42px 12px}.end h2{font-size:11.5vw}.end p{font-size:18px}.end .apps{font-size:16px}.end .apps a{padding:9px}.end .cta{font-size:20px}}
+</style>
 <footer><div class="in">
  <p>18+. El juego puede generar adicción. Ni los bonos ni las slots garantizan ganancias. Ayuda: <a href="https://fejar.org/">FEJAR</a>. Información sobre la autoexclusión: <a href="https://www.jugarbien.es/">jugarbien.es</a>.</p>
  <nav aria-label="Información legal"><a href="https://mejorescasinos.guru/politica-de-privacidad/">Privacidad</a><a href="https://mejorescasinos.guru/politica-de-cookies/">Cookies</a><a href="https://mejorescasinos.guru/terminos-y-condiciones/">Términos y condiciones</a><button class="lnk" id="reopen" hidden>Preferencias de cookies</button></nav>
  <p>Esta página no está afiliada a Telegram ni a Meta.</p>
 </div></footer>
 
-<div class="bar" id="bar"><a class="cta" data-cta="sticky" href="https://t.me/suerteguru"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme gratis al canal</a></div>
+<div class="bar" id="bar"><a class="cta pending" data-cta="sticky" href="#topics"><svg aria-hidden="true"><use href="#tg"/></svg>Elige una carta</a></div>
 <div class="consent" id="consent" role="region" aria-label="Cookies" hidden><div>
  <p>Si aceptas, mediremos la eficacia de los anuncios con el píxel de Meta. <a href="https://mejorescasinos.guru/politica-de-cookies/">Más información</a></p>
  <span><button id="no">Rechazar</button><button id="yes">Aceptar</button></span></div></div>
@@ -195,7 +254,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 20px}footer nav a,.lnk{display:inli
 <script>
 {
 const $ = id => document.getElementById(id);
-const cfg = Object.assign({telegramLink:"https://t.me/suerteguru",pixelId:"",clickEvent:"Lead"}, window.LANDING_CONFIG);
+const cfg = Object.assign({telegramLink:"https://t.me/+oRyk6CX9eXc0MTk0",pixelId:"",clickEvent:"Lead"}, window.LANDING_CONFIG);
 const store = {get(){try{return localStorage.getItem("sg_consent")}catch{return null}},set(v){try{localStorage.setItem("sg_consent",v)}catch{}}};
 
 // Píxel de Meta: solo tras el consentimiento
@@ -224,19 +283,53 @@ $("no").addEventListener("click", () => {const was = pixel; store.set("no"); ask
 $("reopen").addEventListener("click", () => ask(true));
 
 // Botones a Telegram (un solo evento de conversión por visita)
-let sent = false;
-document.querySelectorAll("[data-cta]").forEach(a => {
-  a.href = cfg.telegramLink;
-  a.addEventListener("click", () => {if (!sent) {track(cfg.clickEvent, {content_name:a.dataset.cta,preview:selected?1:0}); sent = pixel}});
-});
-
+let selected=false,sent=false;
+const actions=[...document.querySelectorAll("[data-cta]")];
+actions.forEach(a=>a.addEventListener("click",event=>{
+ if(!selected){
+  event.preventDefault();
+  if(a.dataset.cta!=="hero"){
+   cards[0].focus({preventScroll:true});
+   $("topics").scrollIntoView({block:"center",behavior:still?"instant":"smooth"});
+  }
+  return;
+ }
+ if(!sent && pixel){track(cfg.clickEvent,{content_name:a.dataset.cta,preview:1});sent=true}
+}));
+function unlock(){
+ selected=true;
+ document.body.classList.add("chosen");
+ actions.forEach(a=>{
+  a.href=cfg.telegramLink;
+  a.removeAttribute("aria-disabled");
+  a.removeAttribute("role");
+  a.classList.remove("pending");
+  a.lastChild.textContent="Unirme gratis al canal";
+ });
+ $("stepsText").textContent="Abre Telegram y únete al canal.";
+ renderFeed();
+ track("TopicPreview");
+}
+function sparkle(card){
+ if(still || !card.animate)return;
+ const row=card.parentElement;
+ row.querySelectorAll(".spark").forEach(s=>s.remove());
+ for(let j=0;j<10;j++){
+  const star=document.createElement("span"),angle=j*Math.PI/5;
+  star.className="spark";star.textContent="✦";star.setAttribute("aria-hidden","true");
+  star.style.setProperty("--x",(card.offsetLeft+card.offsetWidth/2-9)+"px");
+  row.append(star);
+  const x=Math.cos(angle)*card.offsetWidth*.79,y=Math.sin(angle)*card.offsetHeight*.87;
+  star.animate([{opacity:0,transform:"scale(.1)"},{opacity:1,offset:.3},{opacity:0,transform:"translate("+x+"px,"+y+"px) rotate(130deg) scale(.5)"}],{duration:570+j*19,easing:"ease-out"}).onfinish=()=>star.remove();
+ }
+}
 // Barra fija en móvil cuando no hay otro botón a la vista
 const seen = new Set();
 const io = new IntersectionObserver(es => {
   es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
   $("bar").classList.toggle("on", !seen.size);
 });
-document.querySelectorAll('[data-cta="hero"],[data-cta="steps"]').forEach(a => io.observe(a));
+document.querySelectorAll('[data-cta="hero"],.end,footer').forEach(a => io.observe(a));
 const online=location.protocol==="http:"||location.protocol==="https:";
 let active=-1,feed=null,loading=false;
 const fmt=new Intl.DateTimeFormat("es-ES",{timeZone:"Europe/Madrid",day:"numeric",month:"short",year:"numeric"});
@@ -252,8 +345,8 @@ function renderCard(){
  if(active<0)return;
  const post=feed?.topics[active];
  const line=document.createElement('span');
- line.textContent=post?post.text:loading?"Cargando publicaciones…":feed?.latest?.length?"No hay publicaciones recientes sobre este tema.":"No hemos podido cargar las publicaciones.";
- $("answer").replaceChildren(line,makeLink(post));
+ line.textContent=post?post.text:loading?"Cargando publicaciones…":"Has elegido "+cards[active].textContent+". Ya puedes unirte al canal.";
+ $("answer").replaceChildren(line);if(post)$("answer").append(makeLink(post));
 }
 function renderFeed(){
  const chat=document.querySelector(".chat");
@@ -265,13 +358,13 @@ function renderFeed(){
    const image=document.createElement("img");
    image.src="reels.webp"; image.alt="";
    const box=document.createElement("div");box.className="msg";
-   box.append(image,makeLink(null));chat.append(box);
+   box.append(image);if(selected)box.append(makeLink(null));chat.append(box);
  }
  for(const p of posts){
    const box=document.createElement('div');box.className='msg';
    if(p.date){const date=document.createElement("b");date.textContent=fmt.format(p.date);box.append(date)}
    const text=document.createElement("span");text.textContent=p.text;
-   box.append(text,makeLink(p));chat.append(box);
+   box.append(text);if(selected)box.append(makeLink(p));chat.append(box);
  }
  renderCard();
 }
@@ -291,14 +384,16 @@ renderFeed();refresh();
 setInterval(refresh,60000);
 document.addEventListener("visibilitychange",refresh);
 const cards=[...document.querySelectorAll(".cards button")];
-let selected=false;
+
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 cards.forEach((card,i)=>card.onclick=()=>{
  cards.forEach(b=>b.setAttribute("aria-pressed",String(b===card)));
- active=i;renderCard();
- if(!still) $("answer").animate([{opacity:.3,transform:"translateY(4px)"},{opacity:1,transform:"none"}],{duration:270});
- if(!selected)track("TopicPreview");
- selected=true;
+ active=i;
+ if(!selected)unlock();else renderCard();
+ sparkle(card);
+ if(!still)spinDice();
+ if(!still && $("answer").animate) $("answer").animate([{opacity:.3,transform:"translateY(4px)"},{opacity:1,transform:"none"}],{duration:270});
+
 });
 const dice=$("dice");
 const model=!still && window.createDice?.(dice);
@@ -309,12 +404,13 @@ function roll(now){
  if(t<1)frame=requestAnimationFrame(roll);
 }
 if(model){model.draw(.45,.25);dice.style.background="none"}
-$("shoot").onclick=()=>{
+function spinDice(){
  if(!still){
   if(model){cancelAnimationFrame(frame);start=performance.now();frame=requestAnimationFrame(roll)}
   dice.animate([{transform:"none"},{transform:"translateY(-13%) scale(1.34) rotate(-22deg)"},{transform:"none"}],{duration:700});
  }
- track("DiceThrow");
-};
+}
+$("shoot").onclick=()=>{spinDice();track("DiceThrow")};
+if(!still && model)spinDice();
 }
 </script></body></html>
