@@ -1,8 +1,8 @@
-const {matchday}=require("./fixtures");
+const {getFeed}=require("./telegram");
 const http = require("http"), fs = require("fs"), path = require("path");
 const dir = path.join(__dirname, "public");
 const types = {".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".png":"image/png",".webp":"image/webp",".woff2":"font/woff2"};
-const link = process.env.TELEGRAM_LINK || "https://t.me/+0r4fWsEHssNkNDhk";
+const link = process.env.TELEGRAM_LINK || "https://t.me/suerteguru";
 if (!/^https:\/\/t\.me\//.test(link)) throw new Error("TELEGRAM_LINK must start with https://t.me/");
 const raw = (process.env.META_PIXEL_ID || "").trim().replace(/^"(.*)"$/, "$1");
 const ids = [...new Set(raw.split(",").map(id=>id.trim()).filter(Boolean))];
@@ -14,9 +14,9 @@ const files = Object.fromEntries(fs.readdirSync(dir).map(f => ["/" + f, fs.readF
 
 http.createServer((req, res) => {
   let p = req.url.split("?")[0];
-  if(p==="/api/match"){
-    res.writeHead(200,{"Content-Type":"application/json","Cache-Control":"no-store"});
-    return matchday().then(match=>res.end(JSON.stringify({match}))).catch(()=>res.end(JSON.stringify({match:null})));
+  if(p==="/api/posts"){
+    res.writeHead(200,{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"});
+    return getFeed().then(data=>res.end(JSON.stringify(data)));
   }
   if (p === "/health") return res.end("ok");
   if (p === "/") p = "/index.html";

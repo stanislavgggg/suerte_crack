@@ -3,322 +3,200 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apuestas.Guru | Pronósticos de fútbol en Telegram</title>
-<meta name="description" content="Comenta los partidos y comparte tus pronósticos con otros aficionados en Telegram. Únete gratis. Solo para mayores de 18 años.">
+<title>Suerte Guru | Slots y bonos en Telegram</title>
+
+<meta name="description" content="Descubre cómo funcionan las slots y qué condiciones tienen los bonos. Únete gratis al canal de Suerte Guru en Telegram. Solo para mayores de 18 años.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b0204">
+<meta name="theme-color" content="#070219">
 <link rel="icon" href="logo.png">
-<link rel="preload" href="fans.webp" as="image">
+<link rel="preload" href="host.webp" as="image">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="preload" href="saira.woff2" as="font" type="font/woff2" crossorigin>
+
 <style>
-@font-face{font-family:Saira;src:url(saira.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}
-:root{color-scheme:dark;--bg:#0b0204;--panel:#1c070c;--line:#4a1620;--red:#ff2a45;--tg:#2aa1ec;--ink:#fff;--soft:#e9cfd3}
+
+@font-face{font-family:BC;src:url(barlow-900-italic.woff2) format("woff2");font-weight:800 900;font-style:italic;font-display:swap}
+@font-face{font-family:BC;src:url(barlow-700-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:BC;src:url(barlow-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{color-scheme:dark;--bg:#070219;--panel:#160a35;--line:#3b1f7a;--red:#ff3b52;--ink:#fff;--soft:#d9cff2}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Saira,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 19px/1.4 BC,Arial,sans-serif;overflow-x:clip}
 html,main{overflow-x:clip}
-h1,h2{margin:0;font-weight:800;font-stretch:62%;line-height:.96;text-transform:uppercase;text-wrap:balance}
+h1,h2{margin:0;font-weight:800;font-style:italic;line-height:.96;text-transform:uppercase;text-wrap:balance}
 h2{font-size:clamp(50px,14vw,120px);line-height:.88}
 p{margin:0}a{color:inherit}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .in{width:min(1120px,100% - 36px);margin-inline:auto}
-.cta{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:11px;width:100%;max-width:440px;min-height:64px;padding:12px 18px;border-radius:14px;background:linear-gradient(#45b6fa,#1a86d6);box-shadow:0 8px 30px rgb(42 161 236/.45),inset 0 1px 0 rgb(255 255 255/.45);color:#fff;font-weight:750;font-size:clamp(16px,5.1vw,21px);white-space:nowrap;line-height:1.15;text-decoration:none;text-shadow:0 1px 2px rgb(0 40 80/.55)}
+.cta{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:11px;width:100%;max-width:440px;min-height:64px;padding:12px 18px;border-radius:14px;background:linear-gradient(#45b6fa,#1a86d6);box-shadow:0 8px 30px rgb(42 161 236/.45),inset 0 1px 0 rgb(255 255 255/.45);color:#fff;font-weight:750;font-size:clamp(20px,6vw,25px);white-space:nowrap;line-height:1.15;text-decoration:none;text-shadow:0 1px 2px rgb(0 40 80/.55)}
 .cta svg{width:27px;height:27px;flex:none}
 .cta:active{transform:scale(.98)}
 .cta::after{content:"";position:absolute;inset:0 auto 0 -40%;width:30%;background:linear-gradient(100deg,transparent,rgb(255 255 255/.45),transparent);animation:sh 4.500s 1.500s infinite}
 @keyframes sh{0%{left:-40%}22%,100%{left:120%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<style>@media(max-width:390px){.hero .top .pill{font-size:12px;padding:4px 8px}.hero .top .pill:before{display:none}.hero .top{gap:4px}}@media(max-width:360px) and (max-height:600px){.hero .game{padding-top:calc(var(--photo)*.49)}.consent{font-size:13px;padding:8px 12px}.hero .cta{min-height:44px}}</style></head>
+<style>
+#answer span,.msg span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+.msg span{-webkit-line-clamp:4}.source{display:block;color:#89e1ff;font-weight:700;line-height:1.25;text-underline-offset:3px}
+.msg .source{margin-top:8px}.phone{width:100%}.msg b{font-size:13px;margin-bottom:4px}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.7 3.3 2.900 10.600c-1.100.4-1.100 1.600 0 1.900l4.700 1.500 1.800 5.600c.3.9 1.200 1 1.800.4l2.600-2.500 4.800 3.600c.8.5 1.700.1 1.900-.9L23.400 4.700c.2-1.200-.7-1.800-1.700-1.400ZM9.600 14.800l-.4 3-1.300-4.300L18 7l-8.400 7.800Z"/></symbol>
 <symbol id="ok" viewBox="0 0 20 20"><path d="m4 10.500 4 4 8-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
 
 <style>
-#ball{position:fixed;left:0;top:0;z-index:2;width:400px;height:400px;margin:-200px 0 0 -200px;pointer-events:none;will-change:transform}
-#glow{position:fixed;left:0;top:0;z-index:1;width:400px;height:400px;margin:-200px 0 0 -200px;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,rgb(255 30 60/.62),rgb(255 30 60/.2) 62%,transparent);will-change:transform}
-.no3d #ball,.no3d #glow{display:none}.no3d .hero .slot,.no3d .end .slot{background:url(ball.webp) center/contain no-repeat;position:relative;z-index:2}
-.top,.play,.see,.say p,.end>*{position:relative;z-index:3}
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:clip;padding-bottom:var(--c,0px);--h:calc(100svh - var(--c,0px));--b:clamp(86px,min(36vw,var(--h)*.196),225px)}
-.bg{position:absolute;inset:0;background:linear-gradient(#13010bcc,#31010a40 32%,#0b0204ef 65%,var(--bg)),url(hero.webp) center 59%/cover}
-.top,.top span,.match,.game,.play,.join{display:flex;align-items:center}
-.top{justify-content:space-between;width:min(1240px,100%);padding:14px 5%;font-weight:750}
-.top span{gap:9px}.top img{border-radius:50%;border:1px solid #fb364a}
-.top .pill{font-size:14px;background:#1a050ac9;border:1px solid #ffffff40;border-radius:20px;padding:5px 12px}
-.pill:before{content:"";width:13px;height:13px;background:currentColor;clip-path:polygon(5% 100%,5% 70%,15% 55%,40% 55%,25% 40%,25% 10%,55% 10%,55% 40%,40% 55%,65% 55%,75% 70%,75% 100%)}
-.game{margin:auto;flex-direction:column;width:min(100% - 32px,480px);padding:8px 0 22px;gap:clamp(12px,2.4svh,32px)}
-.pitch,.play,.join{width:100%}.pitch{position:relative}
-.tag{display:flex;align-items:center;justify-content:center;gap:12px;letter-spacing:.18em;text-transform:uppercase;font-size:13px;font-weight:750}
-.tag:before,.tag:after{content:"";width:34px;height:3px;background:#ff354b;transform:skew(-32deg)}
-h1{font-size:min(19.2vw,97px,var(--h)*.115);letter-spacing:-.035em;font-stretch:59%;font-weight:900;transform:skew(-7deg);text-shadow:0 6px 12px #40000b;white-space:nowrap;margin:5px 0 10px}
-h1 span{color:#ff4054}
-.match{justify-content:center;font-size:clamp(15px,4.7vw,23px);font-stretch:75%;font-weight:750;text-shadow:0 2px 6px black}
-.match>div{flex:1}
-.match svg{display:block;width:min(78%,var(--b)*.66);margin:auto;filter:drop-shadow(0 6px 7px #31000b)}
-.slot{display:block;width:var(--b);height:var(--b);flex:none}
-.label,.fine{font-size:14px;color:#f0d7dc;margin-top:8px}
-.play,.join{flex-direction:column}
-.quiz{width:100%;padding:16px;background:linear-gradient(145deg,#32111af5,#160e12f5);border:1px solid #ffb6bf45;border-radius:22px;box-shadow:0 12px 40px #0b020458}
-.quiz h2{text-transform:none;font-stretch:90%;font-size:23px;line-height:1.15}
-.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
-.picks button{background:#ffffff0b;border:1px solid #ffffff42;cursor:pointer;color:white;border-radius:12px;font:650 clamp(14px,4vw,18px)/1.2 Saira,Arial,sans-serif;font-stretch:76%;padding:8px 0;transition:.18s}
-.picks b{display:block;font-size:26px;font-weight:850}
-.picks button:hover{border-color:white}.picks button[aria-pressed=true]{background:#cf1133;border-color:#ff8493;box-shadow:0 0 20px #e9214d44}
-#answer,.lead{font-size:16px;line-height:1.32;text-wrap:pretty}
-#answer{color:#efdce0;min-height:3.96em;display:block;align-content:center}
-#answer strong{color:#ff94a0}
-.lead{margin:18px auto;max-width:26em;font-weight:550}
-.cta{background:#139ce3;box-shadow:0 8px 28px #009aff38,inset 0 1px #ffffff50;transition:transform .2s}
-.cta:hover{transform:translateY(-2px)}
-.simple .say p span{opacity:1}
+.hero{--h:calc(100svh - var(--c,0px));position:relative;display:grid;align-content:center;justify-items:center;min-height:100svh;padding-bottom:var(--c,0px);background:linear-gradient(180deg,#21003b44,#22054780 78%,#120329),url(street.webp) center 60%/cover}
+.top,.top span,.band,.bar1,.act,.end{display:flex;align-items:center}
+.top{position:absolute;inset:0 0 auto;justify-content:space-between;padding:12px 5%;font-weight:700;z-index:3;text-shadow:0 2px 6px black}
+.top span{gap:9px}.top img,.bar1 img{border-radius:50%;border:1px solid #fe7fff}
+.pill{background:#14062cbf;border:1px solid #ffffff59;border-radius:20px;font-size:15px;padding:5px 12px}
+.pill svg{width:16px;height:16px;color:#75dfff}
+.portrait{width:100%;height:clamp(240px,min(100vw,var(--h)*.54),550px);position:relative;align-self:start}
+.portrait:before{content:"";position:absolute;inset:0;background:linear-gradient(#130420ab,transparent 23%,transparent 49%,#160229cb 85%),url(host.webp) 50% 34%/cover;mask-image:linear-gradient(black 66%,transparent)}
+#shoot{position:absolute;left:1%;top:32%;border:none;background:transparent;width:min(27vw,140px);padding:0;cursor:pointer;filter:drop-shadow(0 5px 12px #fb126c88)}
+#dice{display:block;width:100%;aspect-ratio:1;background:url(dice.webp) center/contain no-repeat}
+h1{position:absolute;bottom:2%;width:100%;text-align:center;line-height:.9;letter-spacing:-.035em;font-size:min(15.6vw,var(--h)*.099,96px);text-shadow:0 4px #68045b,0 6px 20px #200634}
+h1 em,.intro em{display:block;color:#ffdd7d}
+.act{flex-direction:column;text-align:center;width:min(470px,100% - 30px);margin:12px auto 24px;position:relative}
+.deck{width:100%;background:linear-gradient(140deg,#421568ed,#180932f7 65%);border:1px solid #d27fff9c;box-shadow:0 0 25px #c62eff36,inset 0 1px #fff3;border-radius:23px;padding:16px}
+.deck h2{font-size:clamp(23px,6.6vw,32px);text-transform:none;line-height:1.04}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0 10px}
+.cards button{cursor:pointer;background:linear-gradient(#790d8f,#2b0d53);color:white;border:1px solid #ffd587bd;border-radius:13px;font:700 19px BC,sans-serif;padding:4px 4px 7px;box-shadow:0 4px 0 #120424;transition:.24s}
+.cards button i{display:block;width:100%;height:clamp(55px,min(19vw,var(--h)*.113),108px);background:url(reels.webp) 16% 50%/385% auto no-repeat;border-radius:9px;margin-bottom:4px}
+.cards button:nth-child(2) i{background-position:55% 50%}
+.cards button:nth-child(3) i{background-position:86% 50%}
+.cards button:hover,.cards button[aria-pressed=true]{transform:translateY(-5px);border-color:#ffefb9;box-shadow:0 0 17px #ff5daa9c;background:#ffdb78;color:#32072f}
+#answer{min-height:3.75em;align-content:center;font-size:18px;line-height:1.25;color:#f8edff;text-wrap:pretty}
+.cta{margin-top:16px;max-width:100%;background:linear-gradient(120deg,#0dacf0,#166ed1);font-size:clamp(19px,5.6vw,24px)}
+.fine{font-size:15px;color:#eee3ff;margin-top:10px}
+.band{gap:3vw;justify-content:center;position:relative;transform:rotate(-2deg) scale(1.02);background:#ffda80;color:#340743;padding:8px 0;text-transform:uppercase;font:bold italic clamp(15px,4.4vw,36px) BC,sans-serif}
+.band b{color:#bc1769;font-size:.7em}
+main{background:linear-gradient(120deg,#100133cf,#4c046482,#160035de),url(street.webp) center/cover}
+.see{display:grid;justify-items:center;align-items:center;gap:32px;padding:62px 0;text-align:center}
+.intro small{letter-spacing:.15em;font-size:14px;color:#ff9bdc;font-weight:700}
+.intro h2{font-size:min(16vw,100px);margin:16px 0 22px}
+.intro p{max-width:23em;text-wrap:pretty}
+.phone{max-width:368px;text-align:left;border:8px solid #100824;border-radius:36px;overflow:hidden;box-shadow:0 0 0 2px #c76bea,0 0 60px #9f1dfe88;background:#101729;font:15px/1.38 system-ui,sans-serif}
+.bar1{padding:12px 17px;gap:12px;background:#1f233b}.bar1 img{width:42px;height:42px}.bar1 small,.msg b{display:block;color:#83d3ff}
+.chat{padding:12px}.msg{background:#242d44;padding:11px 13px;border-radius:14px 14px 14px 4px;margin-bottom:8px}
+.msg img{width:100%;border-radius:10px;margin-bottom:6px}
+.end{position:relative;overflow:hidden;background:radial-gradient(ellipse at right,#bc046d,#391578 75%);justify-content:center;text-align:center;padding:56px 18px 70px}
+.end div{position:relative}.end h2{font-size:min(14vw,112px)}.end p{margin:18px auto 0;max-width:21em}.end .cta{max-width:440px;margin:24px auto 0}
+.wheel{position:absolute;width:min(150vw,800px);opacity:.23;animation:rotate 55s linear infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.apps{font-size:16px}.apps a{display:inline-block;padding:12px}
+.bar .cta{margin-top:0}
 @media(min-width:900px){
- .game{width:min(1160px,94%);flex-direction:row;gap:5%}.play{width:40%;flex:none}.hero{--b:min(21vw,32svh)}
- .bg{background:linear-gradient(90deg,#09000338,#11020530 45%,#100205f2),linear-gradient(#0b0204ab,transparent 55%,#0b0204),url(hero.webp) left 54%/70% auto no-repeat}
- h1{font-size:min(11vw,135px);margin-bottom:28px}.tag,.label{font-size:17px}.match{font-size:26px}.quiz{padding:24px}.quiz h2{font-size:29px}.picks{margin:20px 0}.picks button{padding:14px 0}.lead{font-size:18px;margin:24px auto}.label{margin-top:24px}
+.hero{grid-template-columns:58% 42%;min-height:max(700px,100svh);align-items:center;align-content:stretch}
+.portrait{height:100%;min-height:600px}.portrait:before{right:-22%;background:linear-gradient(#14032377,transparent 25%,transparent 46%,#220431dc 96%),url(host.webp) 51% 38%/cover;mask-image:linear-gradient(90deg,black 69%,transparent)}
+h1{font-size:min(8.9vw,13svh,148px);bottom:7%}
+.act{margin:68px 6vw 36px 0;width:min(490px,90%)}.deck{padding:26px}.cards{margin:22px 0 14px}.cards button i{height:96px}
+#shoot{left:5%;top:42%;width:22%}
+.see{grid-template-columns:1fr 1fr;text-align:left;padding-block:90px}
+.end{justify-content:flex-start;padding:95px 8%}.wheel{opacity:.9;width:54%;right:-10%}
 }
-@media(max-width:899px) and (max-height:745px), (max-width:899px) and (max-height:900px) and (min-height:746px) {
- .ask .lead{display:none}.ask .join{margin-top:14px}
+@media(max-width:899px){
+.hero{align-content:space-evenly}.portrait{align-self:center}
 }
-@media(max-height:745px) and (max-width:899px){
- .game{gap:10px;padding:3px 0 12px}.top{padding-block:8px}.top img{width:33px;height:33px}.quiz{padding:10px}.quiz h2{font-size:19px}.picks{margin:8px 0}.picks button{padding:5px 0}.picks b{font-size:22px}#answer,.lead{font-size:14px}.lead{margin:10px auto}.hero .cta{min-height:52px}.fine,.label{margin-top:4px;font-size:13px}.hero{--b:clamp(66px,min(30vw,var(--h)*.16),125px)}
+@media(max-width:899px) and (max-height:800px){
+.act{margin:6px auto 18px}.deck{padding:11px}.cards{margin:10px 0 6px}#answer{font-size:16px}.hero .cta{min-height:52px;margin-top:12px}.fine{margin-top:6px;font-size:14px}
 }
-.tag{white-space:nowrap;font-size:clamp(11px,3.2vw,16px)}
-@media(min-width:900px){.bg{background:linear-gradient(90deg,transparent 36%,#100205 70%),linear-gradient(#0b0204ab,transparent 55%,#0b0204),url(hero.webp) left 54%/70% auto no-repeat}}
-@media(max-width:899px) and (max-height:810px){
- .ask .hero{--b:clamp(66px,min(30vw,var(--h)*.16),125px)}
- .ask .game{gap:9px}.ask .quiz{padding:9px}.ask .picks{margin:6px 0}.ask .join{margin-top:9px}
+@media(max-width:899px) and (max-height:700px){
+.portrait{height:max(180px,var(--h)*.49)}.deck{padding:8px}.cards button i{height:clamp(40px,8svh,58px)}.cards button{font-size:16px;padding-bottom:4px}.cards{margin:7px 0 4px}
+.top{padding:6px 12px}.hero .top img{height:28px;width:28px}.hero .pill{font-size:13px}
+#answer{font-size:15px}.hero .cta{min-height:46px;padding:8px;margin-top:8px}.fine{font-size:13px}.act{margin-bottom:10px}
 }
-@media(max-width:899px) and (max-height:625px){
- .ask .quiz h2{display:none}.ask .picks{margin:0 0 4px}.ask .game{padding-top:0;gap:6px}.ask .quiz{padding:6px}
- .ask .hero .cta{min-height:45px;padding:8px}.ask .join{margin-top:6px}.ask h1{margin:2px 0 4px}.ask #answer{font-size:13px}
+@media(max-width:899px){
+ .ask .portrait{height:clamp(170px,min(95vw,var(--h)*.485),505px)}
+ .ask .act{margin:6px auto 10px}.ask .deck{padding:10px}
+ .ask .cards{margin:10px 0 6px}.ask #answer{font-size:16px}
+ .ask .hero .cta{min-height:50px;margin-top:10px}.ask .fine{font-size:14px;margin-top:5px}
+ .hero .portrait:before{background-position:50% 25%}
 }
-</style>
-<canvas id="ball" width="800" height="800" aria-hidden="true"></canvas><div id="glow" aria-hidden="true"></div>
-<header class="hero"><div class="bg" id="bg"></div>
- <div class="top"><span><img src="logo.png" alt="" width="42" height="42">Apuestas.Guru</span><span class="pill">Más de 650 miembros</span></div>
-<div class="game">
- <div class="pitch">
- <div class="tag">Pronósticos de fútbol</div>
- <h1>¿Quién gana<span>?</span></h1>
- <div class="match"><div><svg viewBox="0 0 120 110" aria-hidden="true">
- <defs><linearGradient id="shade1" x2="95%" y2="30%"><stop stop-color="#fff" stop-opacity=".42"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".4"/></linearGradient>
- <path id="kit1" d="M43 7Q60 14 77 7L97 15Q100 16 102 20L117 46L96 57L90 47L91 100Q60 106 29 100L30 47L24 57L3 46L18 20Q20 16 23 15Z"/>
- <clipPath id="cut1"><use href="#kit1"/></clipPath></defs>
- <use href="#kit1" fill="#e7102a"/>
- <g clip-path="url(#cut1)"><path fill="#fff" d="M0 0H19Q38 25 30 55H0ZM120 0H101Q82 25 90 55H120Z"/>
- <path stroke="#e7102a" stroke-width="3" d="M0 38L30 54M90 54L120 38"/>
- <path fill="#280713" stroke="#fff" stroke-width="4" d="M43 5Q60 34 77 5Z"/>
- <path d="M32 43L41 95L30 85M90 46L80 89L90 78" opacity=".19"/>
- <path d="M72 34h11v8l-5.5 4-5.5-4Z" fill="#fff"/><use href="#kit1" fill="url(#shade1)"/></g>
- <use href="#kit1" fill="none" stroke="#fff" stroke-opacity=".55"/></svg>Arsenal</div><span class="slot" data-ball></span><div><svg viewBox="0 0 120 110" aria-hidden="true">
- <defs><linearGradient id="shade2" x2="95%" y2="30%"><stop stop-color="#fff" stop-opacity=".42"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".4"/></linearGradient>
- <path id="kit2" d="M43 7Q60 14 77 7L97 15Q100 16 102 20L117 46L96 57L90 47L91 100Q60 106 29 100L30 47L24 57L3 46L18 20Q20 16 23 15Z"/>
- <clipPath id="cut2"><use href="#kit2"/></clipPath></defs>
- <use href="#kit2" fill="#12151c"/>
- <g clip-path="url(#cut2)"><path stroke="#e82032" stroke-width="11" d="M42 0v110M60 0v110M78 0v110"/><path fill="#171923" d="M0 0H19Q38 25 30 55H0ZM120 0H101Q82 25 90 55H120Z"/>
- <path stroke="#12151c" stroke-width="3" d="M0 38L30 54M90 54L120 38"/>
- <path fill="#280713" stroke="#171923" stroke-width="4" d="M43 5Q60 34 77 5Z"/>
- <path d="M32 43L41 95L30 85M90 46L80 89L90 78" opacity=".19"/>
- <path d="M72 34h11v8l-5.5 4-5.5-4Z" fill="#fff"/><use href="#kit2" fill="url(#shade2)"/></g>
- <use href="#kit2" fill="none" stroke="#fff" stroke-opacity=".55"/></svg>Bournemouth</div></div>
- <div class="label">Partido ya disputado · Premier League</div>
- </div>
- <div class="play">
- <div class="quiz">
- <h2>Haz tu pronóstico</h2>
- <div class="picks" role="group" aria-label="Elige un resultado">
- <button aria-pressed="false"><b>1</b>Arsenal</button>
- <button aria-pressed="false"><b>X</b>Empate</button>
- <button aria-pressed="false"><b>2</b>Bournemouth</button>
- </div>
- <div id="answer" aria-live="polite">Elige 1, X o 2 y descubre qué pronosticamos en Telegram.</div>
- </div>
- <div class="join">
- <p class="lead">Comentamos los partidos en el grupo y publicamos tanto los aciertos como los fallos.</p>
- <a class="cta" data-cta="hero" href="https://t.me/+0r4fWsEHssNkNDhk"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme al grupo gratis</a>
- <p class="fine">+18 · No hace falta apostar</p>
- </div></div></div>
+@media(max-width:899px) and (max-height:770px){
+ .ask .portrait{height:clamp(162px,var(--h)*.45,270px)}
+ .ask .deck{padding:7px}.ask .cards{margin:6px 0 4px}.ask #answer{font-size:15px}
+ .ask .hero .cta{min-height:44px;margin-top:7px}.ask .fine{font-size:13px;margin-top:4px}
+ .ask .act{margin:4px auto 7px}.ask h1{font-size:calc(var(--h)*.088)}
+}
+@media(max-width:899px) and (max-height:615px){
+ .ask .deck h2{display:none}.ask .cards{margin-top:0}
+ .ask .cards button i{height:39px}.ask .portrait{height:calc(var(--h)*.43)}
+}
+@media(max-width:899px) and (max-height:900px){
+ .hero .portrait{max-height:calc(var(--h)*.485)}
+ .hero .act{margin-top:7px}.hero .cta{min-height:50px}
+}
+@media(max-width:899px) and (max-height:700px){.hero .portrait{max-height:calc(var(--h)*.45)}}
+</style><header class="hero">
+<div class="top"><span><img src="logo.png" width="38" height="38" alt="">Suerte Guru</span><span class="pill"><svg aria-hidden="true"><use href="#tg"/></svg>Canal de Telegram</span></div>
+<div class="portrait">
+<button id="shoot" type="button" aria-label="Lanzar los dados"><canvas id="dice" width="320" height="320" aria-hidden="true"></canvas></button>
+<h1>Slots y bonos <em>sin rodeos</em></h1>
+</div>
+<div class="act">
+<div class="deck">
+<h2>¿Qué te apetece ver?</h2>
+<div class="cards" role="group" aria-label="Temas del canal">
+<button aria-pressed="false"><i></i>Slots</button>
+<button aria-pressed="false"><i></i>Bonos</button>
+<button aria-pressed="false"><i></i>Reseñas</button>
+</div>
+<p aria-live="polite" id="answer">Elige un tema para ver la última publicación.</p>
+</div><a class="cta" data-cta="hero" href="https://t.me/suerteguru"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme gratis al canal</a><p class="fine">Solo para mayores de 18 años · No hace falta jugar</p>
+</div>
 </header>
-
-<main><div class="ribbon">Fútbol <i></i> Pronósticos <i></i> Debate <i></i> Gratis</div>
-<style>
-.see{padding-block:70px 40px;display:grid;gap:34px;justify-items:center}
-.see h2{justify-self:start}
-.see .in{display:contents}
-.stage{position:relative;width:min(360px,100%);perspective:1100px}
-.stage .slot{position:absolute;--b:min(250px,62vw);right:-22%;top:-17%}
-.phone{border:9px solid #000;border-radius:40px;background:#0e1621;box-shadow:0 0 0 2px #7c2a37,0 40px 80px #000;overflow:hidden;text-align:left;font:15px/1.4 Roboto,"Segoe UI",system-ui,sans-serif;transform-origin:50% 100%;will-change:transform}
-.bar1{display:flex;align-items:center;gap:11px;padding:14px 16px 11px;background:#17212b}
-.bar1 img{width:40px;height:40px;border-radius:50%}.bar1 b{display:block;font-size:15.5px}.bar1 small{color:#9fb3c4;font-size:13px}
-.chat{padding:14px 10px 18px;display:grid;gap:9px;background:linear-gradient(#0e1621,#1a0c14)}
-.day{justify-self:center;padding:2px 11px;border-radius:99px;background:rgb(0 0 0/.45);font-size:13px}
-.msg{max-width:94%;padding:9px 12px;border-radius:14px 14px 14px 4px;background:#1f2d3b}
-.msg b{display:block}.msg small{display:block;text-align:right;color:#9fb3c4;font-size:13px;margin-top:2px}
-.msg.win{background:#17452f}.msg.lose{background:#5a1622}.msg.win small,.msg.lose small{color:#e3d5d8}
-.js .chat>*{opacity:0;transform:translateY(16px) scale(.96);transition:opacity .35s,transform .35s;transition-delay:calc(var(--i)*.38s)}
-.js .chat.on>*{opacity:1;transform:none}
-.cap{position:relative;z-index:1;max-width:24em;font-size:16px;text-shadow:0 1px 10px #0b0204,0 0 4px #0b0204;text-align:center}
-@media(min-width:900px){.see{width:min(1120px,100% - 80px);margin:auto;grid-template-columns:1.2fr 1fr;align-items:center;padding-block:130px 90px;column-gap:70px}.see .stage{grid-column:2;grid-row:1/3}.see h2{align-self:end}.cap{justify-self:start;align-self:start;text-align:left;font-size:19px}.stage .slot{--b:330px;right:-34%}}
-</style>
+<main>
+<div class="band">Vídeos <b>✦</b> Reseñas <b>✦</b> Encuestas <b>✦</b> Bonos</div>
 <section class="see in">
- <h2>Así vivimos los partidos en <em>Telegram</em></h2>
- <div class="stage"><span class="slot" data-ball></span>
-  <div class="phone" id="phone">
-   <div class="bar1"><img src="logo.png" alt=""><div><b>APUESTAS.GURU</b><small>Canal de Telegram</small></div></div>
-   <div class="chat" id="chat">
-    <div class="day">13 de diciembre</div>
-    <div class="msg"><b>⚽ Arsenal - Bournemouth</b>Pronóstico: gana el Arsenal.<br>Pese a la mala racha, el Arsenal sigue al frente de la Premier.<small>10:17</small></div>
-    <div class="msg win"><b>✅ ¡Acertamos!</b><small>16:16</small></div>
-    <div class="day">21 y 22 de diciembre</div>
-    <div class="msg"><b>⚽ Athletic - Betis</b>Pronóstico: el Betis gana o empata.<small>13:38</small></div>
-    <div class="msg lose"><b>❌ Esta vez fallamos. El Betis perdió.</b>Seguimos 💪<small>12:12</small></div>
-   </div>
-  </div>
- </div>
- <p class="cap">Dos ejemplos del canal. Acertamos con el Arsenal y fallamos con el Betis.</p>
+<div class="intro"><small>SUERTE GURU EN TELEGRAM</small>
+<h2>Un vistazo <em>al canal</em></h2>
+<p>En vídeos cortos te mostramos cómo funcionan las slots. También te explicamos la letra pequeña de los bonos.</p></div>
+<div class="phone">
+<div class="bar1"><img src="logo.png" alt=""><div><b>Suerte Guru</b><small>Canal de Telegram</small></div></div>
+<div class="chat"></div></div>
 </section>
-
-<style>
-.say{position:relative;padding-block:90px 110px}
-.say p{filter:drop-shadow(0 0 7px #0b0204);font-weight:800;font-stretch:62%;text-transform:uppercase;font-size:clamp(46px,12.6vw,116px);line-height:.93;letter-spacing:-.005em}
-.say p span{transition:opacity .25s}
-.js .say p span{opacity:.2}.js .say p span.lit{opacity:1}
-.say .slot{position:absolute;--b:min(300px,70vw);left:70%;top:50%}
-@media(min-width:900px){.say .slot{left:76%;top:14%}}
-</style>
-<section class="say"><span class="slot" data-ball></span><div class="in"><p id="lit">¿Tú cómo lo ves? Cuéntanoslo en el grupo.</p></div></section>
-
-<style>
-.end{position:relative;overflow:clip;padding:64px 18px 0;display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:-6vw}
-.end::before{content:"";position:absolute;inset:0;z-index:0;background:#cf0c2b;clip-path:polygon(0 6vw,100% 0,100% 100%,0 100%)}
-.end h2{font-size:clamp(88px,29vw,300px);line-height:.8;padding-top:7vw}
-.end .how{margin:22px 0 20px;max-width:21em;font-size:19px;font-weight:600;line-height:1.35}
-.end .cta{color:#fff;background:linear-gradient(#167ec9,#0b5c9c);box-shadow:0 10px 30px rgb(60 0 10/.5),inset 0 1px 0 rgb(255 255 255/.4)}
-.apps{margin-top:20px;font-size:15px}
-.apps a{display:inline-flex;align-items:center;min-height:44px;padding:0 5px;font-weight:700}
-.end .slot{position:static;z-index:auto;--b:min(118vw,760px);margin-top:18px;margin-bottom:calc(var(--b)*-.48)}
-</style>
 <section class="end" id="end">
- <h2>¿Te unes?</h2>
- <p class="how">Pulsa el botón para abrir Telegram y confirma que quieres unirte al grupo.</p>
- <a class="cta" data-cta="steps" href="https://t.me/+0r4fWsEHssNkNDhk"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme al grupo gratis</a>
- <p class="apps">¿No tienes Telegram?<br><a href="https://apps.apple.com/app/telegram-messenger/id686449807">App Store</a> <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Google Play</a></p>
- <span class="slot" data-ball></span>
-</section>
+<img class="wheel" src="wheel.webp" loading="lazy" alt="">
+<div><h2>¿Te apuntas?</h2>
+<p>El botón te lleva a Telegram. Allí puedes unirte al canal.</p>
+<a class="cta" data-cta="steps" href="https://t.me/suerteguru"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme gratis al canal</a>
+<p class="apps">¿No tienes Telegram?<br><a href="https://apps.apple.com/app/telegram-messenger/id686449807">App Store</a> <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Google Play</a></p>
+</div></section>
 </main>
-
-<style>
-/* .99: с полностью непрозрачным футером Chrome срезает слой мяча */
-footer{position:relative;z-index:3;background:rgb(11 2 4/.99);padding-block:30px 112px;font-size:14px;color:var(--soft)}
+<style>footer{position:relative;z-index:3;background:rgb(7 2 25/.996);padding-block:30px 112px;font-size:14px;color:var(--soft)}
 footer .in{display:grid;gap:12px}
 footer p a{display:inline-block;padding:11px 3px;margin:-11px -3px}
 footer nav{display:flex;flex-wrap:wrap;gap:0 20px}footer nav a,.lnk{display:inline-flex;align-items:center;min-height:44px}
-.bar{position:fixed;inset:auto 0 var(--c,0px);z-index:5;padding:10px 14px calc(12px + env(safe-area-inset-bottom));pointer-events:none;transform:translateY(130%);visibility:hidden;transition:transform .2s,visibility .2s}
+.bar{position:fixed;inset:auto 0 0;z-index:5;padding:10px 14px calc(12px + env(safe-area-inset-bottom));pointer-events:none;transform:translateY(130%);visibility:hidden;transition:transform .2s,visibility .2s}
 .bar.on{transform:none;visibility:visible}.bar .cta{pointer-events:auto;margin:auto;min-height:58px}
 @media(min-width:900px){.bar{display:none}footer{padding-bottom:36px}}
 .consent{position:fixed;inset:auto 0 0;z-index:9;background:#fff;color:#111;padding:14px 18px calc(14px + env(safe-area-inset-bottom));font-size:14px;line-height:1.4}
 .consent[hidden],.lnk[hidden]{display:none}
 .consent div{max-width:1120px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
 .consent p{flex:1 1 300px}.consent span{display:flex;gap:10px;flex:1 1 240px}
-.consent button{flex:1;min-height:44px;border:2px solid #111;border-radius:10px;background:#fff;color:#111;font:700 15px Saira,Arial,sans-serif;cursor:pointer}
+.consent button{flex:1;min-height:44px;border:2px solid #111;border-radius:10px;background:#fff;color:#111;font:700 15px BC,Arial,sans-serif;cursor:pointer}
 .consent :focus-visible{outline-color:#111}
 .lnk{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 @media(max-width:350px){.top{padding-inline:12px}.top img{width:34px;height:34px}.top span{gap:7px;font-size:14px}.top .pill{padding:4px 9px;font-size:13px}.lead{font-size:16px}}
-@media(max-height:500px) and (orientation:landscape){
- h2{font-size:64px}.say p{font-size:54px}.end h2{font-size:120px;padding-top:4vw}.end .slot{--b:56vw}.see{padding-block:50px 30px}
- .bar .cta{min-height:48px;max-width:330px;margin-right:0}
-}
-</style>
+.bar{bottom:var(--c,0px)}.consent{padding:9px 14px calc(9px + env(safe-area-inset-bottom))}.bar .cta{max-width:460px}</style>
 <footer><div class="in">
- <p>18+. El juego puede generar adicción. Los pronósticos son opiniones y no garantizan resultados. Ayuda: <a href="https://fejar.org/">FEJAR</a>. Autoexclusión e información: <a href="https://www.jugarbien.es/">jugarbien.es</a>.</p>
- <nav aria-label="Información legal"><a href="https://casasdeapuestas.guru/politica-de-privacidad/">Privacidad</a><a href="https://casasdeapuestas.guru/politica-de-cookies/">Cookies</a><a href="https://casasdeapuestas.guru/terminos-y-condiciones/">Términos</a><button class="lnk" id="reopen" hidden>Preferencias de cookies</button></nav>
+ <p>18+. El juego puede generar adicción. Ni los bonos ni las slots garantizan ganancias. Ayuda: <a href="https://fejar.org/">FEJAR</a>. Información sobre la autoexclusión: <a href="https://www.jugarbien.es/">jugarbien.es</a>.</p>
+ <nav aria-label="Información legal"><a href="https://mejorescasinos.guru/politica-de-privacidad/">Privacidad</a><a href="https://mejorescasinos.guru/politica-de-cookies/">Cookies</a><a href="https://mejorescasinos.guru/terminos-y-condiciones/">Términos y condiciones</a><button class="lnk" id="reopen" hidden>Preferencias de cookies</button></nav>
  <p>Esta página no está afiliada a Telegram ni a Meta.</p>
 </div></footer>
 
-<div class="bar" id="bar"><a class="cta" data-cta="sticky" href="https://t.me/+0r4fWsEHssNkNDhk"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme al grupo gratis</a></div>
+<div class="bar" id="bar"><a class="cta" data-cta="sticky" href="https://t.me/suerteguru"><svg aria-hidden="true"><use href="#tg"/></svg>Unirme gratis al canal</a></div>
 <div class="consent" id="consent" role="region" aria-label="Cookies" hidden><div>
- <p>Si aceptas, mediremos la eficacia de los anuncios con el píxel de Meta. <a href="https://casasdeapuestas.guru/politica-de-cookies/">Más información</a></p>
+ <p>Si aceptas, mediremos la eficacia de los anuncios con el píxel de Meta. <a href="https://mejorescasinos.guru/politica-de-cookies/">Más información</a></p>
  <span><button id="no">Rechazar</button><button id="yes">Aceptar</button></span></div></div>
 
-<style>
-.hero{background:linear-gradient(180deg,#20040a33 25%,#450819b5 58%,#250711 100%),url(hero.webp) center/cover;--b:clamp(72px,min(26vw,13svh),128px)}
-.hero .bg{inset:0 0 auto;height:var(--photo);background:linear-gradient(#1b0308bb,transparent 28%,transparent 53%,#390715a1 77%,#490a1800),url(fans.webp) center 38%/cover;mask-image:linear-gradient(black 66%,transparent);transform:none!important}
-.hero{--photo:min(80vw,calc(var(--h)*.48),480px)}
-.top{position:absolute;top:0;padding:10px 4%;text-shadow:0 2px 6px black}
-.top img{width:36px;height:36px}.top .pill{background:#2b010ab8}
-.game{margin:0 auto;padding-top:calc(var(--photo)*.61);gap:12px}
-.tag{width:fit-content;margin:auto;padding:3px 14px;background:#d30730;transform:skew(-8deg);box-shadow:0 4px 14px #39000aac;letter-spacing:.13em}
-.tag:before,.tag:after{display:none}
-h1{font-size:min(18vw,91px,9svh);margin:6px 0;line-height:.96;color:#fff4e5;text-shadow:0 4px #780519,0 6px 20px #33000a}
-h1 span{color:#ffbd36}
-.match>div{line-height:1.04;overflow-wrap:anywhere;position:relative;z-index:3}
-.match svg{margin-bottom:5px}
-.label{display:inline-block;background:#390210cc;border:1px solid #fff3;padding:3px 12px;border-radius:20px;line-height:1.25;color:#ffe9d0;font-weight:600}
-.quiz{background:linear-gradient(125deg,#600f21ed,#270915f7 67%);border-color:#ff9d8866;padding:14px}
-.picks{margin:9px 0}
-.picks button{background:linear-gradient(#ffffff1f,#ffffff06);overflow-wrap:anywhere}
-.picks button b{color:#ffcc65}
-#answer{min-height:2.65em;font-size:15px}
-.lead{margin:12px 0}.hero .cta{min-height:58px}.join{margin-top:0}
-main{background:linear-gradient(170deg,#250711 1%,#48041cb3 23%,#110612e3 48%),url(hero.webp) center top/100% auto}
-.see{padding-block:52px;gap:26px}
-.see h2,.say p,.end h2{transform:skew(-5deg);text-shadow:0 4px 2px #3e0414}
-.see h2 em{color:#ffca53;font-style:normal}
-.say{background:linear-gradient(90deg,#310417a6,transparent 65%),url(kick.webp) center/cover;padding:8vw 0 11vw}
-.say p{max-width:45%;font-size:min(6.7vw,100px)}
-.js .say p span{opacity:.76}.js .say p span.lit{opacity:1}
-.end:before{background:linear-gradient(#95031abb,#e41237a8),url(hero.webp) center 60%/cover}
-.end h2{font-size:clamp(74px,22vw,210px)}
-.end .slot{--b:min(92vw,460px)}
-footer{background:#230710}
-@media(min-width:900px){
- .hero{min-height:max(680px,100svh);--b:min(12vw,17svh);background:linear-gradient(115deg,#4f0012aa,#320311a1),url(hero.webp) right 50%/cover}
- .hero .bg{inset:0 auto 0 0;width:69%;height:100%;background:linear-gradient(#39001370,transparent 23%,transparent 45%,#31000ccd 83%,#250711),url(fans.webp) center 30%/cover;mask-image:linear-gradient(90deg,#000 65%,transparent)}
- .game{margin:auto;padding:0 0 24px;align-items:center;gap:6%}
- .pitch{padding-top:clamp(250px,40svh,560px)}
- .play{padding-top:60px}.quiz{padding:26px;box-shadow:0 14px 55px #23000788}.lead{margin:24px auto;text-shadow:0 1px 5px #000}
- h1{font-size:min(9vw,13svh,122px);margin:9px 0 16px}
- .picks{margin:18px 0}#answer{font-size:17px}
- .see{padding-block:80px}.label{margin-top:12px}
-}
-@media(max-width:899px){
- .say{background:linear-gradient(transparent 25%,#220313cc 58%,#220313),url(kick.webp) 90% 0/auto 73% no-repeat,#220313;padding:60vw 0 15vw}
- .say p{max-width:100%;font-size:12vw}.see h2{font-size:13vw}
- .hero .join{margin-top:10px}.hero .lead{display:none}
- .hero .game{margin-block:auto;padding-bottom:14px}
- .hero .pitch{margin-top:0}
-}
-@media(max-width:899px) and (max-height:785px){
- .hero .game{gap:7px}.hero .quiz{padding:9px}.hero .picks{margin:6px 0}.hero .picks button{padding:4px 0}
- .hero .cta{min-height:48px}.hero .tag{font-size:11px}
- .hero .label{margin-top:4px;font-size:12px}.hero #answer{font-size:14px}
- .hero .join{margin-top:7px}
-}
-@media(max-width:899px) and (max-height:700px){
- .quiz h2{display:none}.hero .tag{display:none}.hero .top{padding-block:5px}.top img{width:27px;height:27px}
- .hero .game{padding-top:calc(var(--photo)*.56)}.hero .picks{margin:0 0 3px}.hero .quiz{padding:5px}
- .hero .match svg{height:36px}.hero .match>div{font-size:15px}
- .hero .fine{font-size:12px;margin:3px 0 0}.hero .label{margin-top:0}
-}
-</style>
-<style>
-.js .chat>*{opacity:1;transform:none}
-.js .chat.on>*{animation:appear .32s ease-out both;animation-delay:calc(var(--i)*.07s)}
-@keyframes appear{from{transform:translateY(7px);opacity:.75}}
-.ribbon{position:relative;z-index:3;display:flex;justify-content:center;align-items:center;gap:3vw;background:#ffca53;color:#310417;transform:rotate(-2deg) scale(1.015);padding:7px 0;font-weight:900;font-stretch:65%;font-size:clamp(16px,4.6vw,32px);text-transform:uppercase;white-space:nowrap;box-shadow:0 6px 18px #3a011a77}
-.ribbon i{width:9px;height:9px;background:#d40c32;transform:rotate(45deg)}
-.see{padding-top:44px}
-@media(max-width:899px){.hero .game{padding-bottom:26px}.see{gap:20px}.end{padding-top:44px}}
-@media(max-width:899px) and (max-height:785px){.hero .game{padding-bottom:12px}}
-@media(max-width:899px) and (max-height:600px){.hero .game{padding-top:calc(var(--photo)*.52)}}
-</style>
-<style>@media(max-width:360px) and (max-height:600px){.hero .game{padding-top:calc(var(--photo)*.49)}.consent{font-size:13px;padding:8px 12px}.hero .cta{min-height:44px}}</style><script src="config.js"></script>
-<script src="ball.js"></script>
+<script src="config.js"></script>
+<script src="dice.js"></script>
+
 <script>
 {
 const $ = id => document.getElementById(id);
-const cfg = Object.assign({telegramLink:"https://t.me/+0r4fWsEHssNkNDhk",pixelId:"",clickEvent:"Lead"}, window.LANDING_CONFIG);
-const store = {get(){try{return localStorage.getItem("ag_consent")}catch{return null}},set(v){try{localStorage.setItem("ag_consent",v)}catch{}}};
+const cfg = Object.assign({telegramLink:"https://t.me/suerteguru",pixelId:"",clickEvent:"Lead"}, window.LANDING_CONFIG);
+const store = {get(){try{return localStorage.getItem("sg_consent")}catch{return null}},set(v){try{localStorage.setItem("sg_consent",v)}catch{}}};
 
 // Píxel de Meta: solo tras el consentimiento
 let pixel = false;
@@ -327,6 +205,7 @@ function ask(on){
   $("consent").hidden = !on;
   document.documentElement.classList.toggle("ask", on);
   document.documentElement.style.setProperty("--c", on ? $("consent").offsetHeight + "px" : "0px");
+
 }
 addEventListener("resize", () => {if (!$("consent").hidden) ask(true)});
 function loadPixel(){
@@ -345,59 +224,10 @@ $("no").addEventListener("click", () => {const was = pixel; store.set("no"); ask
 $("reopen").addEventListener("click", () => ask(true));
 
 // Botones a Telegram (un solo evento de conversión por visita)
-const picks = [...document.querySelectorAll(".picks button")];
-let played = false;
-let fixture=null,loading=false;
-const teams=[...document.querySelectorAll(".match>div")];
-const label=document.querySelector(".label");
-const archive=[teams[0].lastChild.textContent,teams[1].lastChild.textContent,label.textContent,$("answer").textContent];
-const madrid={timeZone:"Europe/Madrid"};
-const dayFormat=new Intl.DateTimeFormat("sv-SE",madrid);
-const hourFormat=new Intl.DateTimeFormat("es-ES",{...madrid,hour:"2-digit",minute:"2-digit"});
-function showMatch(m){
-  fixture=m;
-  const names=m?[m.home,m.away]:archive;
-  teams.forEach((team,i)=>{
-    team.lastChild.textContent=names[i];
-    picks[i*2].lastChild.textContent=m?(i?"Visitante":"Local"):names[i];
-    picks[i*2].setAttribute("aria-label",names[i]);
-  });
-  const when=m && dayFormat.format(m.start)===dayFormat.format(Date.now())?"Hoy":"Mañana";
-  label.textContent=m ? when+" · "+hourFormat.format(m.start)+" h (Madrid) · "+m.league : archive[2];
-  $("answer").textContent=m?"Elige 1, X o 2 y comenta el partido en Telegram.":archive[3];
-  picks.forEach(b=>b.setAttribute("aria-pressed","false"));
-  played=false;
-}
-async function updateMatch(){
-  if(loading || !/^https?:$/.test(location.protocol) || document.hidden)return;
-  loading=true;
-  const expired=()=>fixture && fixture.start<=Date.now();
-  if(expired()) showMatch(null);
-  try{
-    const {match}=await (await fetch("/api/match",{signal:AbortSignal.timeout(10000)})).json();
-    if(expired()) showMatch(null);
-    if(!played && match && match.start>Date.now())showMatch(match);
-    else if(!played && fixture && !match)showMatch(null);
-  }catch{}finally{loading=false}
-}
-
-picks.forEach((btn, i) => btn.onclick = () => {
-  if(fixture && fixture.start<=Date.now()){updateMatch();return}
-  picks.forEach(b => b.setAttribute("aria-pressed", String(b===btn)));
-  if(fixture){
-    $("answer").textContent="Tu pronóstico: "+[fixture.home,"empate",fixture.away][i]+". ¿Lo verán igual en el grupo?";
-  }else $("answer").innerHTML = "<strong>" + (i===0 ? "¡Coincidimos!" : "No coincidimos.") + "</strong> Elegimos al Arsenal. Seguía líder pese a su mala racha.";
-  if (!still) document.querySelector(".match").animate([{transform:"scale(1)"},{transform:"scale(1.055)"},{transform:"scale(1)"}],{duration:350});
-  if (!played) track("PredictionReveal");
-  played = true;
-});
-updateMatch();
-setInterval(updateMatch,60000);
-document.addEventListener("visibilitychange",updateMatch);
 let sent = false;
 document.querySelectorAll("[data-cta]").forEach(a => {
   a.href = cfg.telegramLink;
-  a.addEventListener("click", () => {if (!sent) {track(cfg.clickEvent, {content_name:a.dataset.cta,played:played?1:0}); sent = pixel}});
+  a.addEventListener("click", () => {if (!sent) {track(cfg.clickEvent, {content_name:a.dataset.cta,preview:selected?1:0}); sent = pixel}});
 });
 
 // Barra fija en móvil cuando no hay otro botón a la vista
@@ -407,70 +237,84 @@ const io = new IntersectionObserver(es => {
   $("bar").classList.toggle("on", !seen.size);
 });
 document.querySelectorAll('[data-cta="hero"],[data-cta="steps"]').forEach(a => io.observe(a));
-// Движение: мяч едет между метками [data-ball], скролл крутит его и наклоняет телефон
-const root = document.documentElement, still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const cv = $("ball"), glow = $("glow"), phone = $("phone"), lit = $("lit");
-const ball = !still && typeof createBall==="function" && createBall(cv); if (!ball) root.classList.add("no3d");
-lit.innerHTML = lit.textContent.split(" ").map(w => `<span>${w}</span>`).join(" ");
-const words = [...lit.children];
-new IntersectionObserver((es, o) => es.forEach(e => {if (e.isIntersecting) {e.target.classList.add("on"); o.disconnect()}}), {threshold:.25}).observe($("chat"));
-[...$("chat").children].forEach((m, i) => m.style.setProperty("--i", i));
-
-let stops = [], vh = innerHeight, vw = innerWidth;
-function measure(){
-  // Адресная строка телефона меняет высоту: мелкие изменения не учитываем, иначе мяч дёргается
-  if (innerWidth !== vw || Math.abs(innerHeight - vh) > 120) vh = innerHeight;
-  vw = innerWidth;
-  const max = root.scrollHeight - vh;
-  stops = [...document.querySelectorAll("[data-ball]")].map(e => {
-    let y = 0, x = 0, n = e; while (n) {y += n.offsetTop; x += n.offsetLeft; n = n.offsetParent}
-    const d = e.offsetWidth, cy = y + d/2;
-    return {x:x + d/2, y:cy, d, s:Math.min(max, Math.max(0, cy - vh*.55))};
-  });
-  stops[0].s = 0;
-  stops[stops.length-1].s = Math.min(max, $("end").offsetTop - vh*.25);
+const online=location.protocol==="http:"||location.protocol==="https:";
+let active=-1,feed=null,loading=false;
+const fmt=new Intl.DateTimeFormat("es-ES",{timeZone:"Europe/Madrid",day:"numeric",month:"short",year:"numeric"});
+function makeLink(post){
+ const a=document.createElement("a");
+ a.href=post?post.url:cfg.telegramLink;
+ a.className="source";
+ a.textContent=post?"Leer en Telegram ↗":"Ver el canal en Telegram ↗";
+ a.onclick=()=>track(post?"PostOpen":"ChannelOpen");
+ return a;
 }
-const ease = t => t*t*(3 - 2*t);
-let spin = .5, last = 0, prevY = scrollY, vel = 0;
-function frame(now){
-  const y = scrollY, dt = Math.min(.05, (now - last)/1000); last = now;
-  vel += ((y - prevY) - vel)*.2; prevY = y;
-  if (!still) spin += dt*.55 + vel*.006;
-  let i = 0; while (i < stops.length - 2 && y > stops[i+1].s) i++;
-  const a = stops[i], b = stops[i+1], t = Math.max(0, Math.min(1, (y - a.s)/Math.max(1, b.s - a.s)));
-  // На метке мяч стоит в вёрстке, между метками летит по экрану
-  const k = ease(t), ya = a.y - (t > 0 ? a.s : y), yb = b.y - (y > b.s ? y : b.s);
-  const X = a.x + (b.x - a.x)*k + Math.sin(k*Math.PI)*vw*(i % 2 ? .12 : -.12), Y = ya + (yb - ya)*k + (still ? 0 : Math.sin(now/900)*5), S = a.d + (b.d - a.d)*k;
-  cv.style.opacity = glow.style.opacity = i===0 ? Math.max(0,1-t*6) : i===2 ? k : 0;
-  if (ball) {
-    cv.style.transform = `translate3d(${X}px,${Y}px,0) scale(${S/400})`;
-    glow.style.transform = `translate3d(${X}px,${Y}px,0) scale(${S/400*1.55})`;
-    if (Y + S/2 > 0 && Y - S/2 < innerHeight && (!half || (tick ^= 1))) ball.draw(spin, .35 + y*.0011);
-  }
-  if (!still) {
-
-    const r = phone.parentNode.getBoundingClientRect(), q = Math.max(0, Math.min(1, (r.top - vh*.12)/(vh*.75)));
-    phone.style.transform = `rotateX(${q*11}deg) rotateY(${-9 + q*4}deg) rotateZ(${q*3}deg)`;
-  }
-  const L = lit.getBoundingClientRect(), p = still ? 1 : (vh*.82 - L.top)/(L.height + vh*.18);
-  words.forEach((w, j) => w.classList.toggle("lit", p*words.length > j));
-    // Слабый телефон: уменьшаем разрешение мяча
-  if (ball && dt > .001) {
-    slow = slow*.95 + dt*.05;
-    if (++n > 50 && slow > .024) {if (cv.width > 480) {cv.width = cv.height = Math.round(cv.width*.7); ball.draw(spin, .35 + y*.0011)} else half = true; n = 0; slow = .016}
-  }
-  if (!still && ball) requestAnimationFrame(frame);
+function renderCard(){
+ if(active<0)return;
+ const post=feed?.topics[active];
+ const line=document.createElement('span');
+ line.textContent=post?post.text:loading?"Cargando publicaciones…":feed?.latest?.length?"No hay publicaciones recientes sobre este tema.":"No hemos podido cargar las publicaciones.";
+ $("answer").replaceChildren(line,makeLink(post));
 }
-let slow = .016, n = 0, half = false, tick = 0;
-if (ball && vw < 700) cv.width = cv.height = 680;
-measure(); addEventListener("resize", measure); addEventListener("load", measure); document.fonts?.ready.then(measure);
-new ResizeObserver(measure).observe(document.body);
-if (still || !ball) {
-  root.classList.add("simple");
-  $("chat").classList.add("on");
-} else
-requestAnimationFrame(frame);
+function renderFeed(){
+ const chat=document.querySelector(".chat");
+ const subtitle=document.querySelector(".bar1 small");
+ chat.replaceChildren();
+ const posts=feed?.latest||[];
+ subtitle.textContent=posts.length?(feed.status==="cached"?"Últimas publicaciones disponibles":"Últimas publicaciones"):"Canal de Telegram";
+ if(!posts.length){
+   const image=document.createElement("img");
+   image.src="reels.webp"; image.alt="";
+   const box=document.createElement("div");box.className="msg";
+   box.append(image,makeLink(null));chat.append(box);
+ }
+ for(const p of posts){
+   const box=document.createElement('div');box.className='msg';
+   if(p.date){const date=document.createElement("b");date.textContent=fmt.format(p.date);box.append(date)}
+   const text=document.createElement("span");text.textContent=p.text;
+   box.append(text,makeLink(p));chat.append(box);
+ }
+ renderCard();
 }
-</script>
-</body>
-</html>
+async function refresh(){
+ if(!online||document.hidden||loading)return;
+ loading=true;
+ try{
+  const res=await fetch("/api/posts",{signal:AbortSignal.timeout(15000)});
+  if(!res.ok)throw Error();
+  const data=await res.json();
+  if(!Array.isArray(data.latest)||!Array.isArray(data.topics))throw Error();
+  feed=data;
+ }catch{feed=null}
+ finally{loading=false;renderFeed()}
+}
+renderFeed();refresh();
+setInterval(refresh,60000);
+document.addEventListener("visibilitychange",refresh);
+const cards=[...document.querySelectorAll(".cards button")];
+let selected=false;
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+cards.forEach((card,i)=>card.onclick=()=>{
+ cards.forEach(b=>b.setAttribute("aria-pressed",String(b===card)));
+ active=i;renderCard();
+ if(!still) $("answer").animate([{opacity:.3,transform:"translateY(4px)"},{opacity:1,transform:"none"}],{duration:270});
+ if(!selected)track("TopicPreview");
+ selected=true;
+});
+const dice=$("dice");
+const model=!still && window.createDice?.(dice);
+let start=0,frame=0;
+function roll(now){
+ const t=Math.max(0,Math.min(1,(now-start)/930));
+ model.draw(.45+Math.PI*2*(1-(1-t)**3),.25+Math.sin(t*Math.PI)*1.5);
+ if(t<1)frame=requestAnimationFrame(roll);
+}
+if(model){model.draw(.45,.25);dice.style.background="none"}
+$("shoot").onclick=()=>{
+ if(!still){
+  if(model){cancelAnimationFrame(frame);start=performance.now();frame=requestAnimationFrame(roll)}
+  dice.animate([{transform:"none"},{transform:"translateY(-13%) scale(1.34) rotate(-22deg)"},{transform:"none"}],{duration:700});
+ }
+ track("DiceThrow");
+};
+}
+</script></body></html>

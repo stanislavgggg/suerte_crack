@@ -1,1 +1,1 @@
-{"name":"apuestas-guru-landing","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
+{"name":"suerte-guru-landing","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=18"},"dependencies":{"parse5":"^7.3.0"}}
